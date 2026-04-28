@@ -80,7 +80,7 @@ Este proyecto es el que mejor representa mi perfil porque demuestra mi capacidad
           descripcion: 'Un sistema inteligente para evaluar la salud de la flora nativa, transformando métricas biológicas en índices de crecimiento.',
           tags: ['Vue.js', 'BEM', 'Lógica'],
           link: 'https://github.com/paularubilar/Bitacora-de-bosque-Proyecto-Modulo-4.',
-          imagen: '/src/assets/img/Bitacora-de-bosque..png'
+          imagen: 'imgcard/Bitacora-de-bosque..png'
         },
         {
           id: 2,
@@ -88,7 +88,7 @@ Este proyecto es el que mejor representa mi perfil porque demuestra mi capacidad
           descripcion: 'Billetera digital interactiva desarrollada para la gestión de flujos de dinero y contactos de manera intuitiva.',
           tags: ['jQuery', 'Bootstrap', 'UI'],
           link: 'https://github.com/paularubilar/AlkeWallet',
-          imagen: '/src/assets/img/AlkeWallet.png'
+          imagen: 'imgcard/AlkeWallet.png'
         },
         {
           id: 3,
@@ -96,7 +96,7 @@ Este proyecto es el que mejor representa mi perfil porque demuestra mi capacidad
           descripcion: 'Landing page enfocada en finanzas personales, aplicando diseño responsivo y preprocesadores de estilos.',
           tags: ['SASS', 'Bootstrap', 'Responsive'],
           link: 'https://github.com/paularubilar/Landig-Page-M3',
-          imagen: './src/assets/img/SmartBudget.png'
+          imagen: 'imgcard/SmartBudget.png'
         }
       ]
 
@@ -106,7 +106,7 @@ Este proyecto es el que mejor representa mi perfil porque demuestra mi capacidad
 </script>
 
 <style lang="scss">
-@import "./src/style.css";
+@import "./style.css";
 
 /* Estilos globales y estructura principal */
 * {
